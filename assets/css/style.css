@@ -1,102 +1,43 @@
-/* --- RESETEO Y ESTILOS GLOBALES --- */
-* {
+/* FUERZA EL FONDO OSCURO */
+html, body {
+    background: #0f172a !important; /* Color oscuro de respaldo */
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+    color: white !important;
     margin: 0;
     padding: 0;
-    box-shadow: none !important; /* Quitamos sombras por defecto de Bootstrap */
-}
-
-body {
-    font-family: 'Inter', sans-serif;
-    /* ⭐ DEGRADADO INTENSO EN EL FONDO DE LA PÁGINA ⭐ */
-    /* De azul oscuro profundo a casi negro, para un look Neon Dark */
-    background: linear-gradient(135deg, #0f172a 0%, #1a1a2e 50%, #000000 100%) !important;
-    background-attachment: fixed !important;
     min-height: 100vh;
-    color: #f8f9fa; /* Texto claro para contraste */
 }
 
-/* --- ESCENARIO GRÁFICO (Canvas) CON DEGRADADO VIBRANTE --- */
+/* FUERZA EL DEGRADADO DEL CANVAS */
 #interactCanvas {
-    /* ⭐ DEGRADADO NEÓN INTENSO DENTRO DEL CANVAS ⭐ */
-    /* De azul cian neón a morado profundo, para resaltar mucho */
-    background: linear-gradient(180deg, #00f2fe 0%, #6a11cb 100%) !important;
-    
-    width: 100%;
-    max-width: 700px;
-    height: 450px;
-    border-radius: 16px;
-    cursor: crosshair;
-    
-    /* Sombra neón azul para dar profundidad */
-    box-shadow: 0 10px 50px rgba(0, 242, 254, 0.3) !important;
-    border: 2px solid rgba(255, 255, 255, 0.1);
+    /* Degradado de cian neón a azul profundo */
+    background: linear-gradient(180deg, #00f2fe 0%, #0d6efd 100%) !important;
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 242, 254, 0.4) !important;
+    border: 3px solid rgba(255, 255, 255, 0.2) !important;
 }
 
-/* Contenedor del Canvas (El marco) */
+/* MARCO DEL CANVAS */
 .canvas-container {
-    display: inline-block;
+    background: rgba(255, 255, 255, 0.05) !important;
     padding: 15px;
-    /* Fondo oscuro traslúcido tipo cristal */
-    background: rgba(255, 255, 255, 0.05);
-    border-radius: 25px;
-    backdrop-filter: blur(10px); /* Efecto cristal esmerilado */
-    border: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-/* --- TARJETA DE ESTADÍSTICAS (Estilo Glassmorphism) --- */
-.card {
-    /* Fondo oscuro traslúcido para que se vea el degradado del body */
-    background: rgba(255, 255, 255, 0.03) !important;
+    border-radius: 20px;
     backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.1) !important;
-    border-radius: 20px !important;
-    color: #f8f9fa !important;
-    transition: all 0.3s ease;
+    display: inline-block;
 }
 
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 20px 40px rgba(0, 242, 254, 0.2) !important;
-    border-color: rgba(0, 242, 254, 0.3) !important;
+/* TARJETA DE ESTADÍSTICAS */
+.card {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border: 1px solid rgba(0, 242, 254, 0.3) !important;
+    color: white !important;
+    border-radius: 15px !important;
 }
 
-/* Títulos y textos en la tarjeta */
-.card h5.text-muted {
-    color: rgba(255, 255, 255, 0.5) !important;
-}
-
-.card h2#countNum, .card h2#countPercent {
-    color: #00f2fe !important; /* Azul cian neón para los números */
+/* NÚMEROS EN COLOR CIAN */
+#countNum, #countPercent {
+    color: #00f2fe !important;
     text-shadow: 0 0 10px rgba(0, 242, 254, 0.5);
-}
-
-/* Barra de progreso Neón */
-.progress {
-    background-color: rgba(255, 255, 255, 0.1) !important;
-}
-
-.progress-bar {
-    background-color: #00f2fe !important; /* Azul cian neón */
-}
-
-/* --- NAVBAR Y FOOTER OSCUROS --- */
-.navbar {
-    background: rgba(0, 0, 0, 0.7) !important;
-    backdrop-filter: blur(15px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.navbar-brand {
-    color: #00f2fe !important; /* Título neón */
-}
-
-footer {
-    background: rgba(0, 0, 0, 0.7) !important;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    color: rgba(255, 255, 255, 0.5) !important;
-}
-
-/* Fuentes */
-.font-mono {
-    font-family: 'JetBrains Mono', monospace;
 }
