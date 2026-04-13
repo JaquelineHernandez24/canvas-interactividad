@@ -11,11 +11,11 @@ html, body {
 /* FUERZA EL DEGRADADO DEL CANVAS */
 #interactCanvas {
     /* Degradado de cian neón a azul profundo */
-    background: linear-gradient(180deg, #00f2fe 0%, #0d6efd 100%) !important;
+    background: linear-gradient(180deg, #fe00e594 0%, #d50dfd86 100%) !important;
     display: block;
     margin: 0 auto;
     border-radius: 15px;
-    box-shadow: 0 0 30px rgba(0, 242, 254, 0.4) !important;
+    box-shadow: 0 0 30px rgba(0, 254, 212, 0.5) !important;
     border: 3px solid rgba(255, 255, 255, 0.2) !important;
 }
 
