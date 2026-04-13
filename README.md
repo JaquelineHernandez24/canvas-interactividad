@@ -8,7 +8,7 @@
 ## 📌 Descripción del Proyecto
 Este proyecto consiste en una aplicación interactiva desarrollada con la **Canvas API** de HTML5. El objetivo principal es implementar algoritmos que permitan la interacción en tiempo real entre el usuario y elementos gráficos animados en un entorno 2D.
 
-## 🚀 Reglas de Negocio Implementadas
+## 🚀 Reglas Implementadas
 - **Detección de Coordenadas:** Los objetos cambian de color automáticamente al detectar la posición del cursor (`mouseX` y `mouseY`).
 - **Efecto de Desvanecimiento:** Al hacer clic, los elementos inician un proceso de desvanecimiento gradual (*fade-out*) hasta desaparecer.
 - **Movimiento Vertical Inverso:** Los objetos se desplazan de abajo hacia arriba, iniciando y terminando su ciclo fuera del área visible del canvas.
